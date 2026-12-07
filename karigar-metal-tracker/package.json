@@ -1,0 +1,9 @@
+{
+  "name": "karigar-metal-tracker",
+  "version": "1.0.0",
+  "description": "Issue metal to karigars, track what comes back, finished pieces, scrap and wastage.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^4.19.2", "xlsx": "npm:@e965/xlsx@^0.20.3" }
+}
